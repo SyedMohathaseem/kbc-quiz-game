@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KBC Quiz Game | Flask</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
+  </head>
+  <body>
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+
+    <main class="app-shell">
+      <header class="top-bar">
+        <div>
+          <p class="eyebrow">Kaun Banega Crorepati Inspired</p>
+          <h1>KBC Quiz Arena</h1>
+        </div>
+        <div class="score-pill">
+          <span>High Score</span>
+          <strong id="highScore">Rs. 0</strong>
+        </div>
+      </header>
+
+      <section id="startScreen" class="start-screen card">
+        <h2>Choose Your Difficulty</h2>
+        <p>
+          Answer quickly, use lifelines wisely, and climb the prize ladder.
+        </p>
+
+        <div class="difficulty-grid">
+          <button class="difficulty-btn" data-difficulty="easy">Easy</button>
+          <button class="difficulty-btn" data-difficulty="medium">Medium</button>
+          <button class="difficulty-btn" data-difficulty="hard">Hard</button>
+        </div>
+      </section>
+
+      <section id="gameScreen" class="game-screen hidden">
+        <aside class="left-panel card">
+          <div class="status-block">
+            <p class="label">Question</p>
+            <p id="questionProgress" class="value">0 / 0</p>
+          </div>
+
+          <div class="status-block">
+            <p class="label">Timer</p>
+            <p id="timer" class="value timer">12s</p>
+          </div>
+
+          <div class="status-block">
+            <p class="label">Current Winnings</p>
+            <p id="currentWinnings" class="value">Rs. 0</p>
+          </div>
+
+          <div class="lifelines">
+            <p class="panel-title">Lifelines</p>
+            <button id="fiftyBtn" class="lifeline-btn">50-50</button>
+            <button id="skipBtn" class="lifeline-btn">Skip</button>
+          </div>
+
+          <div class="ladder-wrap">
+            <p class="panel-title">Prize Ladder</p>
+            <ul id="prizeLadder" class="prize-ladder"></ul>
+          </div>
+        </aside>
+
+        <section class="right-panel card">
+          <p id="difficultyTag" class="difficulty-tag">Difficulty: Easy</p>
+          <h2 id="questionText" class="question-text">Loading question...</h2>
+
+          <div id="optionsContainer" class="options-grid"></div>
+
+          <p id="feedback" class="feedback">Select an option to answer.</p>
+        </section>
+      </section>
+
+      <section id="resultScreen" class="result-screen card hidden">
+        <h2 id="resultTitle">Game Over</h2>
+        <p id="resultMessage">Your final winnings: Rs. 0</p>
+        <button id="playAgainBtn" class="play-again">Play Again</button>
+      </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+  </body>
+</html>

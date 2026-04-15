@@ -1,0 +1,102 @@
+[
+  {
+    "question": "What is the capital of India?",
+    "options": ["Mumbai", "New Delhi", "Kolkata", "Chennai"],
+    "correct_answer": "B",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which keyword is used to define a function in Python?",
+    "options": ["func", "define", "def", "lambda"],
+    "correct_answer": "C",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which planet is known as the Red Planet?",
+    "options": ["Earth", "Venus", "Mars", "Jupiter"],
+    "correct_answer": "C",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How many continents are there on Earth?",
+    "options": ["5", "6", "7", "8"],
+    "correct_answer": "C",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who wrote the play 'Romeo and Juliet'?",
+    "options": ["Charles Dickens", "William Shakespeare", "Mark Twain", "Jane Austen"],
+    "correct_answer": "B",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the output type of the expression 5 / 2 in Python 3?",
+    "options": ["int", "float", "str", "bool"],
+    "correct_answer": "B",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which data structure uses key-value pairs in Python?",
+    "options": ["list", "tuple", "set", "dictionary"],
+    "correct_answer": "D",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which sorting algorithm has average time complexity O(n log n)?",
+    "options": ["Bubble Sort", "Quick Sort", "Selection Sort", "Insertion Sort"],
+    "correct_answer": "B",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In SQL, which command is used to remove all rows from a table but keep the table structure?",
+    "options": ["DELETE TABLE", "DROP TABLE", "TRUNCATE TABLE", "REMOVE ALL"],
+    "correct_answer": "C",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the default value of __name__ when a Python file is run directly?",
+    "options": ["__file__", "__main__", "main", "__run__"],
+    "correct_answer": "B",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which principle allows using a child class object where parent class object is expected?",
+    "options": ["Encapsulation", "Abstraction", "Polymorphism", "Inheritance"],
+    "correct_answer": "C",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What does ACID stand for in database systems?",
+    "options": [
+      "Atomicity, Consistency, Isolation, Durability",
+      "Accuracy, Consistency, Integration, Durability",
+      "Atomicity, Clarity, Isolation, Dependency",
+      "Accuracy, Clarity, Integration, Dependency"
+    ],
+    "correct_answer": "A",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In networking, what is the main purpose of DNS?",
+    "options": [
+      "Encrypt web traffic",
+      "Assign IP addresses dynamically",
+      "Translate domain names to IP addresses",
+      "Filter malicious packets"
+    ],
+    "correct_answer": "C",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Python module is commonly used for working with regular expressions?",
+    "options": ["regex", "re", "pyregex", "expr"],
+    "correct_answer": "B",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which traversal method visits nodes in the order left-root-right in a binary tree?",
+    "options": ["Preorder", "Postorder", "Level-order", "Inorder"],
+    "correct_answer": "D",
+    "difficulty": "hard"
+  }
+]
